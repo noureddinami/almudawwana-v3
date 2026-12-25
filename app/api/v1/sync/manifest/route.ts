@@ -24,8 +24,7 @@ export async function GET() {
 
   await Promise.all(
     TABLES.map(async ({ key, table }) => {
-      // Mêmes filtres que /api/v1/sync/[resource] pour que les comptes concordent
-      const inForce = (q: any) => (table === 'articles' ? q.eq('status', 'in_force') : q)
+      const inForce = (q: any) => q // aucun filtre : mêmes lignes que /api/v1/sync/[resource]
       const { count } = await inForce(supabase.from(table).select('id', { count: 'exact', head: true }))
       const { data } = await inForce(supabase.from(table).select('updated_at'))
         .order('updated_at', { ascending: false })

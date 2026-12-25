@@ -73,7 +73,7 @@ export async function GET(req: NextRequest, { params }: { params: Promise<{ reso
     .order('id', { ascending: true })
 
   if (!idsOnly && updatedSince) q = q.gt('updated_at', updatedSince)
-  if (resource === 'articles') q = q.eq('status', 'in_force')
+  // Pas de filtre de statut : l'app affiche les mêmes articles que le site web (qui n'en filtre aucun)
 
   const { data, count, error } = await q.range(from, to)
   if (error) return NextResponse.json({ message: error.message }, { status: 500 })
