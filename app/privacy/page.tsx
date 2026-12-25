@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 
 const BASE_URL = 'https://modawana.app'
-const CONTACT = 'contact@modawanamaroc.com'
+const CONTACT = 'modawanamaroc@gmail.com'
 const UPDATED = '25 ديسمبر 2026 / 25 décembre 2026'
 
 export const metadata: Metadata = {
