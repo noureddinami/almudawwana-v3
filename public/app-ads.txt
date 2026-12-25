@@ -1,0 +1,2 @@
+# app-ads.txt — à compléter avec l'ID éditeur AdMob (AdMob > Paramètres > Informations du compte > ID éditeur)
+# Format : google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
